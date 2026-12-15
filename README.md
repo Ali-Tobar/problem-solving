@@ -7,7 +7,7 @@ A structured archive of algorithmic exercises from **Codewars**, built to sharpe
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=fff)
 ![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20.13-339933?style=flat-square&logo=nodedotjs&logoColor=fff)
-![Codewars](https://img.shields.io/badge/Codewars-53_Solutions-B1361E?style=flat-square&logo=codewars&logoColor=fff)
+![Codewars](https://img.shields.io/badge/Codewars-59_Solutions-B1361E?style=flat-square&logo=codewars&logoColor=fff)
 ![Tests](https://img.shields.io/badge/Tests-7%2F7_Passing-2EA44F?style=flat-square)
 
 [Overview](#overview) · [Engineering Highlights](#engineering-highlights) · [Solution Index](#solution-index) · [Quick Start](#quick-start) · [Repository Structure](#repository-structure) · [Roadmap](#roadmap)
@@ -22,9 +22,9 @@ Rather than treating coding katas as one-off snippets, this repository treats ea
 
 | Track | Platform | Difficulty Breakdown | Total Solutions | Verification | Location |
 | --- | --- | --- | --: | --- | --- |
-| **JavaScript** | Codewars | `10 × 7 kyu`, `35 × 8 kyu` | **45** | Browser Console (`index.html`) | [`JavaScript/Codewars/`](./JavaScript/Codewars/) |
-| **TypeScript** | Codewars | `8 × 8 kyu` *(7 in `8-kyu/`, 1 in `codewars/`)* | **8** | `tsc --noEmit` & `node --test` (`4/8` tested) | [`TypeScript/src/codewars/`](./TypeScript/src/codewars/) |
-| **Total** | **Codewars** | **8 kyu – 7 kyu** | **53** | — | — |
+| **JavaScript** | Codewars | `13 × 7 kyu`, `35 × 8 kyu` | **48** | Browser Console (`index.html`) | [`JavaScript/Codewars/`](./JavaScript/Codewars/) |
+| **TypeScript** | Codewars | `11 × 8 kyu` | **11** | `tsc --noEmit` & `node --test` (`4/11` tested) | [`TypeScript/src/codewars/`](./TypeScript/src/codewars/) |
+| **Total** | **Codewars** | **8 kyu – 7 kyu** | **59** | — | — |
 
 > **Note:** [`TypeScript/src/practice/add.ts`](./TypeScript/src/practice/add.ts) and [`TypeScript/tests/practice/add.test.ts`](./TypeScript/tests/practice/add.test.ts) serve as a baseline setup/test example and are excluded from the kata count above.
 
@@ -70,7 +70,7 @@ Several solutions intentionally keep initial working implementations alongside o
 
 ## Solution Index
 
-### TypeScript — Codewars (8 Katas)
+### TypeScript — Codewars (11 Katas)
 
 | # | Kata | Tier | Concepts & Techniques | Solution | Unit Tests |
 | --: | --- | --- | --- | --- | --- |
@@ -81,11 +81,14 @@ Several solutions intentionally keep initial working implementations alongside o
 | 05 | Convert a Boolean to a String | 8 kyu | `String()`, `.toString()`, template literals, ternary | [`convert-a-boolean-to-a-string.ts`](./TypeScript/src/codewars/8-kyu/convert-a-boolean-to-a-string.ts) | [`convert-a-boolean-to-a-string.test.ts`](./TypeScript/tests/codewars/8-kyu/convert-a-boolean-to-a-string.test.ts) |
 | 06 | Price of Mangoes | 8 kyu | $O(n)$ loop vs. $O(1)$ arithmetic formula | [`price-of-mangoes.ts`](./TypeScript/src/codewars/8-kyu/price-of-mangoes.ts) | — |
 | 07 | Quarter of the Year | 8 kyu | Guard branching vs. `Math.ceil(month / 3)` | [`quarter-of-the-year.ts`](./TypeScript/src/codewars/8-kyu/quarter-of-the-year.ts) | — |
-| 08 | Third Angle of a Triangle | 8 kyu | Triangle interior angle sum arithmetic | [`Third angle-of-a-triangle.ts`](./TypeScript/src/codewars/Third%20angle-of-a-triangle.ts) | — |
+| 08 | Third Angle of a Triangle | 8 kyu | Triangle interior angle sum arithmetic | [`Third angle-of-a-triangle.ts`](./TypeScript/src/codewars/8-kyu/Third%20angle-of-a-triangle.ts) | — |
+| 09 | Simple Multiplication | 8 kyu | Parity check with arithmetic scaling | [`simple-multiplication.ts`](./TypeScript/src/codewars/8-kyu/simple-multiplication.ts) | — |
+| 10 | Reversed Words | 8 kyu | `.trim()`, `.split()`, `.reverse()`, `.join()` | [`reversed-words.ts`](./TypeScript/src/codewars/8-kyu/reversed-words.ts) | — |
+| 11 | Keep Hydrated! | 8 kyu | `Math.floor` hydration calculation | [`keep-hydrated!.ts`](./TypeScript/src/codewars/8-kyu/keep-hydrated!.ts) | — |
 
 ---
 
-### JavaScript — Codewars 7 kyu (10 Katas)
+### JavaScript — Codewars 7 kyu (13 Katas)
 
 | # | Kata | Concepts & Techniques | Solution | Browser Folder |
 | --: | --- | --- | --- | --- |
@@ -99,6 +102,9 @@ Several solutions intentionally keep initial working implementations alongside o
 | 08 | List Filtering | Type narrowing (`typeof === "number"`, `Number.isInteger`) | [`script.js`](./JavaScript/Codewars/7-kyu/08-%20List%20Filtering/script.js) | [`08- List Filtering/`](./JavaScript/Codewars/7-kyu/08-%20List%20Filtering/) |
 | 09 | Isograms | Case-insensitive `Set` lookup with early return | [`script.js`](./JavaScript/Codewars/7-kyu/09-%20Isograms/script.js) | [`09- Isograms/`](./JavaScript/Codewars/7-kyu/09-%20Isograms/) |
 | 10 | Exes and Ohs | Character frequency counting (`for...of`, `split`, `filter`) | [`script.js`](./JavaScript/Codewars/7-kyu/10-%20Exes%20and%20Ohs/script.js) | [`10- Exes and Ohs/`](./JavaScript/Codewars/7-kyu/10-%20Exes%20and%20Ohs/) |
+| 11 | Shortest Word | Word length comparison and `Math.min` | [`script.js`](./JavaScript/Codewars/7-kyu/11-%20Shortest%20Word/script.js) | [`11- Shortest Word/`](./JavaScript/Codewars/7-kyu/11-%20Shortest%20Word/) |
+| 12 | Jaden Casing Strings | String splitting and title-style capitalization | [`script.js`](./JavaScript/Codewars/7-kyu/12-%20Jaden%20Casing%20Strings/script.js) | [`12- Jaden Casing Strings/`](./JavaScript/Codewars/7-kyu/12-%20Jaden%20Casing%20Strings/) |
+| 13 | Odd or Even | Array reduction and modulo parity check | [`script.js`](./JavaScript/Codewars/7-kyu/13-%20%20Odd%20or%20Even/script.js) | [`13-  Odd or Even/`](./JavaScript/Codewars/7-kyu/13-%20%20Odd%20or%20Even/) |
 
 ---
 
@@ -179,14 +185,13 @@ npm test
 problem-solving/
 ├── JavaScript/
 │   ├── Codewars/
-│   │   ├── 7-kyu/                       # 10 katas (index.html + script.js)
+│   │   ├── 7-kyu/                       # 13 katas (index.html + script.js)
 │   │   └── 8-kyu/                       # 35 katas (index.html + script.js / main.js)
 │   └── Practice/                        # Reserved for standalone JS exercises
 ├── TypeScript/
 │   ├── src/
 │   │   ├── codewars/
-│   │   │   ├── 8-kyu/                   # 7 strict TypeScript kata solutions
-│   │   │   └── Third angle-of-a-triangle.ts
+│   │   │   └── 8-kyu/                   # 11 strict TypeScript kata solutions
 │   │   └── practice/                    # Setup baseline (add.ts)
 │   ├── tests/
 │   │   ├── codewars/8-kyu/              # 4 kata unit test suites (node:test)
@@ -201,7 +206,6 @@ problem-solving/
 ## Roadmap
 
 - [ ] Expand `node:test` unit test coverage across all TypeScript kata solutions (including edge cases)
-- [ ] Standardize [`Third angle-of-a-triangle.ts`](./TypeScript/src/codewars/Third%20angle-of-a-triangle.ts) into `TypeScript/src/codewars/8-kyu/` with kebab-case naming and tests
 - [ ] Progress into **6 kyu** and **5 kyu** challenges (hash maps, two pointers, recursion, sliding window)
 - [ ] Populate `JavaScript/Practice/` and `TypeScript/src/practice/` with standalone data-structure & algorithm drills
 - [ ] Document Big-O time/space complexity annotations inline on multi-approach solutions

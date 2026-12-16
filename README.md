@@ -7,7 +7,7 @@ A structured archive of algorithmic exercises from **Codewars**, built to sharpe
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Strict-3178C6?style=flat-square&logo=typescript&logoColor=fff)
 ![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20.13-339933?style=flat-square&logo=nodedotjs&logoColor=fff)
-![Codewars](https://img.shields.io/badge/Codewars-59_Solutions-B1361E?style=flat-square&logo=codewars&logoColor=fff)
+![Codewars](https://img.shields.io/badge/Codewars-61_Solutions-B1361E?style=flat-square&logo=codewars&logoColor=fff)
 ![Tests](https://img.shields.io/badge/Tests-7%2F7_Passing-2EA44F?style=flat-square)
 
 [Overview](#overview) · [Engineering Highlights](#engineering-highlights) · [Solution Index](#solution-index) · [Quick Start](#quick-start) · [Repository Structure](#repository-structure) · [Roadmap](#roadmap)
@@ -22,9 +22,9 @@ Rather than treating coding katas as one-off snippets, this repository treats ea
 
 | Track | Platform | Difficulty Breakdown | Total Solutions | Verification | Location |
 | --- | --- | --- | --: | --- | --- |
-| **JavaScript** | Codewars | `13 × 7 kyu`, `35 × 8 kyu` | **48** | Browser Console (`index.html`) | [`JavaScript/Codewars/`](./JavaScript/Codewars/) |
-| **TypeScript** | Codewars | `11 × 8 kyu` | **11** | `tsc --noEmit` & `node --test` (`4/11` tested) | [`TypeScript/src/codewars/`](./TypeScript/src/codewars/) |
-| **Total** | **Codewars** | **8 kyu – 7 kyu** | **59** | — | — |
+| **JavaScript** | Codewars | `14 × 7 kyu`, `35 × 8 kyu` | **49** | Browser Console (`index.html`) | [`JavaScript/Codewars/`](./JavaScript/Codewars/) |
+| **TypeScript** | Codewars | `12 × 8 kyu` | **12** | `tsc --noEmit` & `node --test` (`4/12` tested) | [`TypeScript/src/codewars/`](./TypeScript/src/codewars/) |
+| **Total** | **Codewars** | **8 kyu – 7 kyu** | **61** | — | — |
 
 > **Note:** [`TypeScript/src/practice/add.ts`](./TypeScript/src/practice/add.ts) and [`TypeScript/tests/practice/add.test.ts`](./TypeScript/tests/practice/add.test.ts) serve as a baseline setup/test example and are excluded from the kata count above.
 
@@ -70,7 +70,7 @@ Several solutions intentionally keep initial working implementations alongside o
 
 ## Solution Index
 
-### TypeScript — Codewars (11 Katas)
+### TypeScript — Codewars (12 Katas)
 
 | # | Kata | Tier | Concepts & Techniques | Solution | Unit Tests |
 | --: | --- | --- | --- | --- | --- |
@@ -85,10 +85,11 @@ Several solutions intentionally keep initial working implementations alongside o
 | 09 | Simple Multiplication | 8 kyu | Parity check with arithmetic scaling | [`simple-multiplication.ts`](./TypeScript/src/codewars/8-kyu/simple-multiplication.ts) | — |
 | 10 | Reversed Words | 8 kyu | `.trim()`, `.split()`, `.reverse()`, `.join()` | [`reversed-words.ts`](./TypeScript/src/codewars/8-kyu/reversed-words.ts) | — |
 | 11 | Keep Hydrated! | 8 kyu | `Math.floor` hydration calculation | [`keep-hydrated!.ts`](./TypeScript/src/codewars/8-kyu/keep-hydrated!.ts) | — |
+| 12 | Filter out the geese | 8 kyu | `Array.prototype.filter()` with `includes()` exclusion | [`filter-out-the-geese.ts`](./TypeScript/src/codewars/8-kyu/filter-out-the-geese.ts) | — |
 
 ---
 
-### JavaScript — Codewars 7 kyu (13 Katas)
+### JavaScript — Codewars 7 kyu (14 Katas)
 
 | # | Kata | Concepts & Techniques | Solution | Browser Folder |
 | --: | --- | --- | --- | --- |
@@ -105,6 +106,7 @@ Several solutions intentionally keep initial working implementations alongside o
 | 11 | Shortest Word | Word length comparison and `Math.min` | [`script.js`](./JavaScript/Codewars/7-kyu/11-%20Shortest%20Word/script.js) | [`11- Shortest Word/`](./JavaScript/Codewars/7-kyu/11-%20Shortest%20Word/) |
 | 12 | Jaden Casing Strings | String splitting and title-style capitalization | [`script.js`](./JavaScript/Codewars/7-kyu/12-%20Jaden%20Casing%20Strings/script.js) | [`12- Jaden Casing Strings/`](./JavaScript/Codewars/7-kyu/12-%20Jaden%20Casing%20Strings/) |
 | 13 | Odd or Even | Array reduction and modulo parity check | [`script.js`](./JavaScript/Codewars/7-kyu/13-%20%20Odd%20or%20Even/script.js) | [`13-  Odd or Even/`](./JavaScript/Codewars/7-kyu/13-%20%20Odd%20or%20Even/) |
+| 14 | Don't give me five! | Inclusive ranges and digit-string filtering | [`script.js`](./JavaScript/Codewars/7-kyu/14-%20Don't%20give%20me%20five/script.js) | [`14- Don't give me five/`](./JavaScript/Codewars/7-kyu/14-%20Don't%20give%20me%20five/) |
 
 ---
 
@@ -185,16 +187,19 @@ npm test
 problem-solving/
 ├── JavaScript/
 │   ├── Codewars/
-│   │   ├── 7-kyu/                       # 13 katas (index.html + script.js)
+│   │   ├── 7-kyu/                       # 14 katas (index.html + script.js)
+│   │   │   └── 14- Don't give me five/ # JavaScript 7 kyu kata
 │   │   └── 8-kyu/                       # 35 katas (index.html + script.js / main.js)
 │   └── Practice/                        # Reserved for standalone JS exercises
 ├── TypeScript/
 │   ├── src/
 │   │   ├── codewars/
-│   │   │   └── 8-kyu/                   # 11 strict TypeScript kata solutions
+│   │   │   └── 8-kyu/                   # 12 strict TypeScript kata solutions
+│   │   │       └── filter-out-the-geese.ts
 │   │   └── practice/                    # Setup baseline (add.ts)
 │   ├── tests/
-│   │   ├── codewars/8-kyu/              # 4 kata unit test suites (node:test)
+│   │   ├── codewars/8-kyu/
+│   │   │   └── filter-out-the-geese.test.ts
 │   │   └── practice/                    # Setup baseline test (add.test.ts)
 │   ├── package.json
 │   └── tsconfig.json
